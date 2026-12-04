@@ -1,2 +1,2 @@
 # NAVORA
-Navora: An AI-powered adaptive travel planning platform that continuously optimizes journeys based on traveler preferences, constraints, and real-time changes.
+Navora: An AI-powered adaptive travel planning platform that continuously optimizes journeys based on traveler preferences, constraints, and real-time changes.Also consist of a Admin dashboard and a traveller web dashboard
